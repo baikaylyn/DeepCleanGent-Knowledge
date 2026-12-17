@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.17.4",
+  "version": "2026.12.17.5",
   "updatedAt": "2026-12-17",
-  "entryCount": 104,
-  "fileUrl": "https://github.com/baikaylyn/DeepCleanGent-Knowledge/releases/download/v4/knowledge.json",
-  "sha256": "340c4f0f262e6fb42b6e6f795f8a729e53fbdb1cda1b16d3da0fc7efde152a4d",
+  "entryCount": 109,
+  "fileUrl": "https://github.com/baikaylyn/DeepCleanGent-Knowledge/releases/download/v5/knowledge.json",
+  "sha256": "664f24fd31bbb71ff25c492f20ab5398dc6151f86eb06c6654aa2ba2fc88c97c",
   "notes": "DeepCleanGent 目录归因知识包：每条说明目录归属、用途、留存原因与删除影响。"
 }
